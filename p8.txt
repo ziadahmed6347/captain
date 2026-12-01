@@ -1,4 +1,45 @@
- Inc. and its affiliates.
+uess"&&l?ce=(0,u.jsxs)("div",{className:"kp-center",children:[(0,u.jsx)("div",{className:"kp-badge",children:c("guess.badge")}),(0,u.jsx)("h2",{className:"kp-h2",children:c("guess.title",{name:l.players[Ar].name})}),(0,u.jsx)("p",{className:"kp-sub",children:c("guess.sub")}),(0,u.jsx)("input",{className:"kp-input",placeholder:c("guess.ph"),value:Ht,onChange:x=>Gt(x.target.value),onKeyDown:x=>{x.key==="Enter"&&Ht.trim()&&Wo()}}),(0,u.jsx)("button",{type:"button",className:"kp-btn",disabled:!Ht.trim(),onClick:Wo,children:c("guess.go")})]}):t==="end"&&l&&(ce=(0,u.jsxs)("div",{className:"kp-center",children:[(0,u.jsx)("div",{className:"kp-trophy",children:Tt?"\u{1F575}\uFE0F":"\u{1F3C6}"}),(0,u.jsx)("h2",{className:"kp-h1",children:c(Tt?"end.spy":"end.team")}),l.mode==="solo"&&(0,u.jsxs)("div",{className:"kp-badge "+(Sn?"win":"lose"),children:[c(Sn?"end.win":"end.lose"),Sn&&W?" \xB7 "+c("end.prize",{n:5}):""]}),(0,u.jsxs)("div",{className:"kp-card front end kp-shake",children:[(0,u.jsx)("div",{className:"kp-role",children:c("end.was")}),(0,u.jsx)(br,{it:l.target}),(0,u.jsx)("div",{className:"kp-name",children:hi(l.target)}),(0,u.jsxs)("small",{children:[c("end.spywas",{name:l.players[Ar].name}),l.caught?" "+c(l.spyGuessed?"end.caughtRight":"end.caughtWrong"):" "+c("end.notCaught")]}),l.caught&&l.guess&&(0,u.jsx)("small",{children:c("end.guess",{g:l.guess})})]}),l.mode==="party"&&(0,u.jsx)("div",{className:"kp-list",children:l.players.map((x,E)=>{let p=x.spy?Tt:!Tt;return(0,u.jsxs)("div",{className:"kp-row",children:[(0,u.jsx)("span",{className:"kp-dot",style:{background:x.color}}),(0,u.jsx)("b",{children:x.name}),(0,u.jsx)("span",{className:"kp-clue "+(p?"winc":"losec"),children:c(p?"end.won":"end.lost")})]},E)})}),(0,u.jsx)("button",{type:"button",className:"kp-btn",onClick:()=>Qt(l.mode),children:c("end.new")}),(0,u.jsx)("button",{type:"button",className:"kp-btn ghost",onClick:()=>{Wn(),Q("home")},children:c("end.home")})]}));return(0,u.jsxs)("div",{className:"kp-app",onClickCapture:x=>{let E=x.target.closest&&x.target.closest("button");E&&!E.disabled&&Rp()},children:[Li(),(0,u.jsxs)("div",{className:"kp-wrap",children:[Vo(),ce,zi?(0,u.jsx)(Uo,{}):null]})]})}var Un=Ne(ht()),hu=class extends qp.default.Component{state={err:!1};static getDerivedStateFromError(){return{err:!0}}render(){return this.state.err?(0,Un.jsxs)("div",{style:{color:"#fff",textAlign:"center",padding:32,fontFamily:"sans-serif"},children:[(0,Un.jsx)("h2",{children:c("boundary.title")}),(0,Un.jsx)("button",{style:{fontSize:18,padding:"12px 24px",borderRadius:12},onClick:()=>{try{localStorage.removeItem("kp_session_v1")}catch{}location.reload()},children:c("boundary.btn")})]}):this.props.children}};(0,Jp.createRoot)(document.getElementById("root")).render((0,Un.jsx)(hu,{children:(0,Un.jsx)(Xp,{})}));})();
+/*! Bundled license information:
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+scheduler/cjs/scheduler.production.min.js:
+  (**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-dom/cjs/react-dom.production.min.js:
+  (**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react-jsx-runtime.production.min.js:
+  (**
+   * @license React
+   * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
    *
    * This source code is licensed under the MIT license found in the
    * LICENSE file in the root directory of this source tree.
