@@ -1,0 +1,47 @@
+ame:"kp-badge",children:"\u0627\u0644\u062A\u0635\u0648\u064A\u062A \u0627\u0644\u0633\u0631\u064A"}),(0,m.jsxs)("h2",{className:"kp-h2",children:["\u0633\u0644\u0651\u0645 \u0627\u0644\u0645\u0648\u0628\u0627\u064A\u0644 \u0644\u0640 ",n.players[T].name]}),(0,m.jsxs)("button",{type:"button",className:"kp-btn",onClick:()=>x(!0),children:["\u0623\u0646\u0627 ",n.players[T].name,"\u060C \u062C\u0627\u0647\u0632"]})]})})}else if(e==="var"&&n){let T=n.players.map(()=>0);n.votes.forEach(L=>{L!==null&&T[L]++}),Ce=(0,m.jsxs)("div",{className:"kp-center",children:[(0,m.jsxs)("div",{className:"kp-var",children:[(0,m.jsx)("div",{className:"kp-varbadge",children:"VAR"}),M===0&&(0,m.jsxs)("div",{className:"kp-scan",children:[(0,m.jsx)("div",{className:"kp-line"}),(0,m.jsx)("b",{children:"\u062C\u0627\u0631\u064A \u0645\u0631\u0627\u062C\u0639\u0629 \u0627\u0644\u0623\u0635\u0648\u0627\u062A\u2026"})]}),M>=1&&(0,m.jsx)("div",{className:"kp-tally",children:n.players.map((L,j)=>(0,m.jsxs)("div",{className:"kp-trow",children:[(0,m.jsx)("span",{className:"kp-dot",style:{background:L.color}}),(0,m.jsx)("b",{children:L.name}),(0,m.jsx)("span",{className:"kp-bar",children:(0,m.jsx)("i",{style:{width:`${T[j]/n.players.length*100}%`,background:L.color}})}),(0,m.jsx)("em",{children:T[j]})]},j))}),M>=2&&(0,m.jsx)("div",{className:"kp-verdict"+(n.caught?" ok":" no"),children:n.caught?`\u0627\u0644\u0642\u0631\u0627\u0631: ${n.players[zt].name} \u0647\u0648 \u0627\u0644\u062C\u0627\u0633\u0648\u0633! \u2705`:"\u0627\u0644\u0642\u0631\u0627\u0631: \u0627\u0644\u062C\u0627\u0633\u0648\u0633 \u0644\u0633\u0647 \u0645\u0633\u062A\u062E\u0628\u064A \u274C"})]}),M>=2&&(0,m.jsx)("button",{type:"button",className:"kp-btn",onClick:tr,children:"\u0643\u0645\u0651\u0644"})]})}else e==="guess"&&n?Ce=(0,m.jsxs)("div",{className:"kp-center",children:[(0,m.jsx)("div",{className:"kp-badge",children:"\u0641\u0631\u0635\u0629 \u0623\u062E\u064A\u0631\u0629 \u0644\u0644\u062C\u0627\u0633\u0648\u0633"}),(0,m.jsxs)("h2",{className:"kp-h2",children:[n.players[zt].name,"\u060C \u062E\u0645\u0651\u0646 \u0627\u0633\u0645 \u0627\u0644\u0644\u0627\u0639\u0628"]}),(0,m.jsx)("p",{className:"kp-sub",children:"\u0644\u0648 \u062E\u0645\u0651\u0646\u062A \u0635\u062D \u0628\u062A\u0643\u0633\u0628 \u062D\u062A\u0649 \u0644\u0648 \u0627\u062A\u0643\u0634\u0641\u062A!"}),(0,m.jsx)("input",{className:"kp-input",placeholder:"\u0627\u0633\u0645 \u0627\u0644\u0644\u0627\u0639\u0628",value:Xe,onChange:T=>Ze(T.target.value),onKeyDown:T=>{T.key==="Enter"&&Xe.trim()&&nr()}}),(0,m.jsx)("button",{type:"button",className:"kp-btn",disabled:!Xe.trim(),onClick:nr,children:"\u062F\u0647 \u062A\u062E\u0645\u064A\u0646\u064A"})]}):e==="end"&&n&&(Ce=(0,m.jsxs)("div",{className:"kp-center",children:[(0,m.jsx)("div",{className:"kp-trophy",children:bt?"\u{1F575}\uFE0F":"\u{1F3C6}"}),(0,m.jsx)("h2",{className:"kp-h1",children:bt?"\u0627\u0644\u062C\u0627\u0633\u0648\u0633 \u0643\u0633\u0628!":"\u0627\u0644\u0641\u0631\u064A\u0642 \u0643\u0633\u0628!"}),n.mode==="solo"&&(0,m.jsx)("div",{className:"kp-badge "+(pe?"win":"lose"),children:pe?"\u0627\u0646\u062A \u0643\u0633\u0628\u062A \u{1F389}":"\u0627\u0646\u062A \u062E\u0633\u0631\u062A \u0627\u0644\u0645\u0631\u0629 \u062F\u064A"}),(0,m.jsxs)("div",{className:"kp-card front end",children:[(0,m.jsx)("div",{className:"kp-role",children:"\u0627\u0644\u0644\u0627\u0639\u0628 \u0643\u0627\u0646"}),(0,m.jsx)("div",{className:"kp-name",children:n.target.n}),(0,m.jsxs)("small",{children:["\u0627\u0644\u062C\u0627\u0633\u0648\u0633: ",n.players[zt].name,n.caught?n.spyGuessed?" (\u0627\u062A\u0643\u0634\u0641 \u0628\u0633 \u062E\u0645\u0651\u0646 \u0635\u062D)":" (\u0627\u062A\u0643\u0634\u0641 \u0648\u062E\u0645\u0651\u0646 \u063A\u0644\u0637)":" (\u0645\u062D\u062F\u0634 \u0643\u0634\u0641\u0647)"]}),n.caught&&n.guess&&(0,m.jsxs)("small",{children:["\u062A\u062E\u0645\u064A\u0646\u0647: ",n.guess]})]}),(0,m.jsx)("button",{type:"button",className:"kp-btn",onClick:()=>qt(n.mode),children:"\u062C\u0648\u0644\u0629 \u062C\u062F\u064A\u062F\u0629"}),(0,m.jsx)("button",{type:"button",className:"kp-btn ghost",onClick:()=>{Jn(),W("home")},children:"\u0627\u0644\u0642\u0627\u0626\u0645\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"})]}));return(0,m.jsxs)("div",{className:"kp-app",dir:"rtl",children:[rl(),(0,m.jsxs)("div",{className:"kp-wrap",children:[Mo(),Ce]})]})}var df=qe(_t());(0,cf.createRoot)(document.getElementById("root")).render((0,df.jsx)(af,{}));})();
+/*! Bundled license information:
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+scheduler/cjs/scheduler.production.min.js:
+  (**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-dom/cjs/react-dom.production.min.js:
+  (**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react-jsx-runtime.production.min.js:
+  (**
+   * @license React
+   * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+*/
