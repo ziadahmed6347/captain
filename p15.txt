@@ -1,0 +1,47 @@
+ssName:"kp-btn alt",onClick:en,children:u("discuss.vote")})]})}else if(t==="vote"&&a){let b=a.mode==="solo"?a.me:P,I=a.mode==="solo"||F;ne=(0,c.jsx)("div",{className:"kp-center",children:I?(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)("h2",{className:"kp-h2",children:u("vote.who",{name:a.players[b].name})}),(0,c.jsx)("button",{type:"button",className:"kp-btn ghost sm",onClick:()=>Sa(!xr),children:u(xr?"vote.hideRev":"vote.review")}),xr&&(0,c.jsx)("div",{className:"kp-list",children:a.order.map(W=>(0,c.jsxs)("div",{className:"kp-row",children:[(0,c.jsx)("span",{className:"kp-dot",style:{background:a.players[W].color}}),(0,c.jsx)("b",{children:a.players[W].name}),(0,c.jsx)("span",{className:"kp-clue",children:kc(a.clues[W])})]},W))}),(0,c.jsx)("div",{className:"kp-circle",children:a.players.map((W,J)=>J===b?null:(0,c.jsxs)("button",{type:"button",className:"kp-vball"+(Kt===J?" sel":""),onClick:()=>bt(J),children:[(0,c.jsx)(ls,{gender:W.gender||"boy",color:W.color,size:74}),(0,c.jsx)("span",{style:{borderColor:W.color},children:W.name})]},J))}),(0,c.jsx)("button",{type:"button",className:"kp-btn",disabled:Kt===null,onClick:()=>{Kt!==null&&(xs(b,Kt),Me(30))},children:Kt===null?u("vote.pick"):u("vote.go",{name:a.players[Kt].name})})]}):(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)("div",{className:"kp-badge",children:u("vote.badge")}),(0,c.jsx)("h2",{className:"kp-h2",children:u("reveal.hand",{name:a.players[b].name})}),(0,c.jsx)("button",{type:"button",className:"kp-btn",onClick:()=>z(!0),children:u("vote.ready",{name:a.players[b].name})})]})})}else if(t==="var"&&a){let b=a.players.map(()=>0);a.votes.forEach(I=>{I!==null&&b[I]++}),jt===2&&Me([60,40,60]),ne=(0,c.jsxs)("div",{className:"kp-center",children:[(0,c.jsxs)("div",{className:"kp-var"+(jt>=2?" kp-shake":""),children:[(0,c.jsx)("div",{className:"kp-varbadge",children:"VAR"}),jt===0&&(0,c.jsxs)("div",{className:"kp-scan",children:[(0,c.jsx)("div",{className:"kp-line"}),(0,c.jsx)("b",{children:u("var.scan")})]}),jt>=1&&(0,c.jsx)("div",{className:"kp-tally",children:a.players.map((I,W)=>(0,c.jsxs)("div",{className:"kp-trow",children:[(0,c.jsx)("span",{className:"kp-dot",style:{background:I.color}}),(0,c.jsx)("b",{children:I.name}),(0,c.jsx)("span",{className:"kp-bar",children:(0,c.jsx)("i",{style:{width:`${b[W]/a.players.length*100}%`,background:I.color}})}),(0,c.jsx)("em",{children:b[W]})]},W))}),jt>=2&&(0,c.jsx)("div",{className:"kp-verdict"+(a.caught?" ok":" no"),children:a.caught?u("var.caught",{name:a.players[tn].name}):u("var.free")})]}),jt>=2&&(0,c.jsx)("button",{type:"button",className:"kp-btn",onClick:Ss,children:u("var.next")})]})}else t==="guess"&&a?ne=(0,c.jsxs)("div",{className:"kp-center",children:[(0,c.jsx)("div",{className:"kp-badge",children:u("guess.badge")}),(0,c.jsx)("h2",{className:"kp-h2",children:u("guess.title",{name:a.players[tn].name})}),(0,c.jsx)("p",{className:"kp-sub",children:u("guess.sub")}),(0,c.jsx)("input",{className:"kp-input",placeholder:u("guess.ph"),value:le,onChange:b=>Re(b.target.value),onKeyDown:b=>{b.key==="Enter"&&le.trim()&&Kn()}}),(0,c.jsx)("button",{type:"button",className:"kp-btn",disabled:!le.trim(),onClick:Kn,children:u("guess.go")})]}):t==="end"&&a&&(ne=(0,c.jsxs)("div",{className:"kp-center",children:[(0,c.jsx)("div",{className:"kp-trophy",children:Ne?"\u{1F575}\uFE0F":"\u{1F3C6}"}),(0,c.jsx)("h2",{className:"kp-h1",children:u(Ne?"end.spy":"end.team")}),a.mode==="solo"&&(0,c.jsxs)("div",{className:"kp-badge "+(Wt?"win":"lose"),children:[u(Wt?"end.win":"end.lose"),Wt&&K?" \xB7 "+u("end.prize",{n:5}):""]}),(0,c.jsxs)("div",{className:"kp-card front end kp-shake",children:[(0,c.jsx)("div",{className:"kp-role",children:u("end.was")}),(0,c.jsx)(to,{it:a.target}),(0,c.jsx)("div",{className:"kp-name",children:ns(a.target)}),(0,c.jsxs)("small",{children:[u("end.spywas",{name:a.players[tn].name}),a.caught?" "+u(a.spyGuessed?"end.caughtRight":"end.caughtWrong"):" "+u("end.notCaught")]}),a.caught&&a.guess&&(0,c.jsx)("small",{children:u("end.guess",{g:a.guess})})]}),a.mode==="party"&&(0,c.jsx)("div",{className:"kp-list",children:a.players.map((b,I)=>{let W=b.spy?Ne:!Ne;return(0,c.jsxs)("div",{className:"kp-row",children:[(0,c.jsx)("span",{className:"kp-dot",style:{background:b.color}}),(0,c.jsx)("b",{children:b.name}),(0,c.jsx)("span",{className:"kp-clue "+(W?"winc":"losec"),children:u(W?"end.won":"end.lost")})]},I)})}),(0,c.jsx)("button",{type:"button",className:"kp-btn",onClick:()=>bn(a.mode),children:u("end.new")}),(0,c.jsx)("button",{type:"button",className:"kp-btn ghost",onClick:()=>{yr(),ee("home")},children:u("end.home")})]}));return(0,c.jsxs)("div",{className:"kp-app",onClickCapture:b=>{let I=b.target.closest&&b.target.closest("button");I&&!I.disabled&&O0()},children:[Aa(),(0,c.jsxs)("div",{className:"kp-wrap",children:[oe(),ne,ct?(0,c.jsx)(Sr,{}):null]})]})}var br=Pe(yt());try{let t=new URLSearchParams(location.search).get("ref");t&&t.trim()&&localStorage.setItem("kp_ref",t.trim().slice(0,24))}catch{}var wc=class extends pm.default.Component{state={err:!1};static getDerivedStateFromError(){return{err:!0}}render(){return this.state.err?(0,br.jsxs)("div",{style:{color:"#fff",textAlign:"center",padding:32,fontFamily:"sans-serif"},children:[(0,br.jsx)("h2",{children:u("boundary.title")}),(0,br.jsx)("button",{style:{fontSize:18,padding:"12px 24px",borderRadius:12},onClick:()=>{try{localStorage.removeItem("kp_session_v1")}catch{}location.reload()},children:u("boundary.btn")})]}):this.props.children}};(0,mm.createRoot)(document.getElementById("root")).render((0,br.jsx)(wc,{children:(0,br.jsx)(fm,{})}));})();
+/*! Bundled license information:
+
+react/cjs/react.production.min.js:
+  (**
+   * @license React
+   * react.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+scheduler/cjs/scheduler.production.min.js:
+  (**
+   * @license React
+   * scheduler.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react-dom/cjs/react-dom.production.min.js:
+  (**
+   * @license React
+   * react-dom.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+
+react/cjs/react-jsx-runtime.production.min.js:
+  (**
+   * @license React
+   * react-jsx-runtime.production.min.js
+   *
+   * Copyright (c) Facebook, Inc. and its affiliates.
+   *
+   * This source code is licensed under the MIT license found in the
+   * LICENSE file in the root directory of this source tree.
+   *)
+*/
